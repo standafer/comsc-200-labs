@@ -1,0 +1,36 @@
+# utility script to run assignments
+#!/usr/bin/env bash
+# Usage: ./run assignment4
+# (or ./run 4, ./run Assignment4)
+set -euo pipefail
+
+if [ $# -lt 1 ]; then
+    echo "usage: $0 <assignment>   e.g. $0 assignment4  or  $0 4" >&2
+    exit 1
+fi
+
+cd "$(dirname "$0")"
+
+arg="$1"
+shift
+num="${arg//[!0-9]/}"
+dir="Assignment${num}"
+
+if [ -z "$num" ] || [ ! -d "$dir" ]; then
+    echo "no such folder: $dir" >&2
+    exit 1
+fi
+
+cd "$dir"
+shopt -s nullglob
+sources=(*.cpp)
+if [ ${#sources[@]} -eq 0 ]; then
+    echo "no .cpp files in $dir" >&2
+    exit 1
+fi
+
+echo "building ${sources[*]}"
+g++ -std=c++17 -Wall -Wextra -g "${sources[@]}" -o main
+echo "running $dir/main"
+echo "----------------------------------------"
+exec ./main "$@"
