@@ -1,11 +1,13 @@
-# utility script to run assignments
 #!/usr/bin/env bash
+# utility script to run assignments
 # Usage: ./run assignment4
 # (or ./run 4, ./run Assignment4)
+# If the folder has several programs with a main() (like Assignment9's
+# app_prog1.cpp .. app_prog5.cpp), pick one: ./run 9 2  or  ./run 9 app_prog2.cpp
 set -euo pipefail
 
 if [ $# -lt 1 ]; then
-    echo "usage: $0 <assignment>   e.g. $0 assignment4  or  $0 4" >&2
+    echo "usage: $0 <assignment> [program]   e.g. $0 assignment4  or  $0 9 2" >&2
     exit 1
 fi
 
@@ -27,6 +29,39 @@ sources=(*.cpp)
 if [ ${#sources[@]} -eq 0 ]; then
     echo "no .cpp files in $dir" >&2
     exit 1
+fi
+
+# files that define main()
+mains=()
+for f in "${sources[@]}"; do
+    grep -qE '^[[:space:]]*int[[:space:]]+main[[:space:]]*\(' "$f" && mains+=("$f")
+done
+
+if [ ${#mains[@]} -gt 1 ]; then
+    pick="${1:-}"
+    chosen=""
+    if [ -n "$pick" ]; then
+        for f in "${mains[@]}"; do
+            if [ "$f" = "$pick" ] || [[ "$f" =~ [^0-9]${pick}\.cpp$ ]]; then
+                chosen="$f"
+                break
+            fi
+        done
+    fi
+    if [ -z "$chosen" ]; then
+        echo "$dir has several programs; pick one: $0 $num <name or number>" >&2
+        printf '  %s\n' "${mains[@]}" >&2
+        exit 1
+    fi
+    shift
+    # keep every file without a main(), plus the chosen program
+    build=()
+    for f in "${sources[@]}"; do
+        is_main=0
+        for m in "${mains[@]}"; do [ "$f" = "$m" ] && is_main=1; done
+        [ $is_main -eq 0 ] && build+=("$f")
+    done
+    sources=("${build[@]}" "$chosen")
 fi
 
 echo "building ${sources[*]}"

@@ -1,0 +1,1083 @@
+building Ethan_Standafer_200_assign5.cpp Ethan_Standafer_FuelGauge.cpp Ethan_Standafer_Odometer.cpp
+running Assignment5/main
+----------------------------------------
+Mileage: 1
+Fuel level: 15 gallons
+------------------------------
+Mileage: 2
+Fuel level: 15 gallons
+------------------------------
+Mileage: 3
+Fuel level: 15 gallons
+------------------------------
+Mileage: 4
+Fuel level: 15 gallons
+------------------------------
+Mileage: 5
+Fuel level: 15 gallons
+------------------------------
+Mileage: 6
+Fuel level: 15 gallons
+------------------------------
+Mileage: 7
+Fuel level: 15 gallons
+------------------------------
+Mileage: 8
+Fuel level: 15 gallons
+------------------------------
+Mileage: 9
+Fuel level: 15 gallons
+------------------------------
+Mileage: 10
+Fuel level: 15 gallons
+------------------------------
+Mileage: 11
+Fuel level: 15 gallons
+------------------------------
+Mileage: 12
+Fuel level: 15 gallons
+------------------------------
+Mileage: 13
+Fuel level: 15 gallons
+------------------------------
+Mileage: 14
+Fuel level: 15 gallons
+------------------------------
+Mileage: 15
+Fuel level: 15 gallons
+------------------------------
+Mileage: 16
+Fuel level: 15 gallons
+------------------------------
+Mileage: 17
+Fuel level: 15 gallons
+------------------------------
+Mileage: 18
+Fuel level: 15 gallons
+------------------------------
+Mileage: 19
+Fuel level: 15 gallons
+------------------------------
+Mileage: 20
+Fuel level: 15 gallons
+------------------------------
+Mileage: 21
+Fuel level: 15 gallons
+------------------------------
+Mileage: 22
+Fuel level: 15 gallons
+------------------------------
+Mileage: 23
+Fuel level: 15 gallons
+------------------------------
+Mileage: 24
+Fuel level: 14 gallons
+------------------------------
+Mileage: 25
+Fuel level: 14 gallons
+------------------------------
+Mileage: 26
+Fuel level: 14 gallons
+------------------------------
+Mileage: 27
+Fuel level: 14 gallons
+------------------------------
+Mileage: 28
+Fuel level: 14 gallons
+------------------------------
+Mileage: 29
+Fuel level: 14 gallons
+------------------------------
+Mileage: 30
+Fuel level: 14 gallons
+------------------------------
+Mileage: 31
+Fuel level: 14 gallons
+------------------------------
+Mileage: 32
+Fuel level: 14 gallons
+------------------------------
+Mileage: 33
+Fuel level: 14 gallons
+------------------------------
+Mileage: 34
+Fuel level: 14 gallons
+------------------------------
+Mileage: 35
+Fuel level: 14 gallons
+------------------------------
+Mileage: 36
+Fuel level: 14 gallons
+------------------------------
+Mileage: 37
+Fuel level: 14 gallons
+------------------------------
+Mileage: 38
+Fuel level: 14 gallons
+------------------------------
+Mileage: 39
+Fuel level: 14 gallons
+------------------------------
+Mileage: 40
+Fuel level: 14 gallons
+------------------------------
+Mileage: 41
+Fuel level: 14 gallons
+------------------------------
+Mileage: 42
+Fuel level: 14 gallons
+------------------------------
+Mileage: 43
+Fuel level: 14 gallons
+------------------------------
+Mileage: 44
+Fuel level: 14 gallons
+------------------------------
+Mileage: 45
+Fuel level: 14 gallons
+------------------------------
+Mileage: 46
+Fuel level: 14 gallons
+------------------------------
+Mileage: 47
+Fuel level: 14 gallons
+------------------------------
+Mileage: 48
+Fuel level: 13 gallons
+------------------------------
+Mileage: 49
+Fuel level: 13 gallons
+------------------------------
+Mileage: 50
+Fuel level: 13 gallons
+------------------------------
+Mileage: 51
+Fuel level: 13 gallons
+------------------------------
+Mileage: 52
+Fuel level: 13 gallons
+------------------------------
+Mileage: 53
+Fuel level: 13 gallons
+------------------------------
+Mileage: 54
+Fuel level: 13 gallons
+------------------------------
+Mileage: 55
+Fuel level: 13 gallons
+------------------------------
+Mileage: 56
+Fuel level: 13 gallons
+------------------------------
+Mileage: 57
+Fuel level: 13 gallons
+------------------------------
+Mileage: 58
+Fuel level: 13 gallons
+------------------------------
+Mileage: 59
+Fuel level: 13 gallons
+------------------------------
+Mileage: 60
+Fuel level: 13 gallons
+------------------------------
+Mileage: 61
+Fuel level: 13 gallons
+------------------------------
+Mileage: 62
+Fuel level: 13 gallons
+------------------------------
+Mileage: 63
+Fuel level: 13 gallons
+------------------------------
+Mileage: 64
+Fuel level: 13 gallons
+------------------------------
+Mileage: 65
+Fuel level: 13 gallons
+------------------------------
+Mileage: 66
+Fuel level: 13 gallons
+------------------------------
+Mileage: 67
+Fuel level: 13 gallons
+------------------------------
+Mileage: 68
+Fuel level: 13 gallons
+------------------------------
+Mileage: 69
+Fuel level: 13 gallons
+------------------------------
+Mileage: 70
+Fuel level: 13 gallons
+------------------------------
+Mileage: 71
+Fuel level: 13 gallons
+------------------------------
+Mileage: 72
+Fuel level: 12 gallons
+------------------------------
+Mileage: 73
+Fuel level: 12 gallons
+------------------------------
+Mileage: 74
+Fuel level: 12 gallons
+------------------------------
+Mileage: 75
+Fuel level: 12 gallons
+------------------------------
+Mileage: 76
+Fuel level: 12 gallons
+------------------------------
+Mileage: 77
+Fuel level: 12 gallons
+------------------------------
+Mileage: 78
+Fuel level: 12 gallons
+------------------------------
+Mileage: 79
+Fuel level: 12 gallons
+------------------------------
+Mileage: 80
+Fuel level: 12 gallons
+------------------------------
+Mileage: 81
+Fuel level: 12 gallons
+------------------------------
+Mileage: 82
+Fuel level: 12 gallons
+------------------------------
+Mileage: 83
+Fuel level: 12 gallons
+------------------------------
+Mileage: 84
+Fuel level: 12 gallons
+------------------------------
+Mileage: 85
+Fuel level: 12 gallons
+------------------------------
+Mileage: 86
+Fuel level: 12 gallons
+------------------------------
+Mileage: 87
+Fuel level: 12 gallons
+------------------------------
+Mileage: 88
+Fuel level: 12 gallons
+------------------------------
+Mileage: 89
+Fuel level: 12 gallons
+------------------------------
+Mileage: 90
+Fuel level: 12 gallons
+------------------------------
+Mileage: 91
+Fuel level: 12 gallons
+------------------------------
+Mileage: 92
+Fuel level: 12 gallons
+------------------------------
+Mileage: 93
+Fuel level: 12 gallons
+------------------------------
+Mileage: 94
+Fuel level: 12 gallons
+------------------------------
+Mileage: 95
+Fuel level: 12 gallons
+------------------------------
+Mileage: 96
+Fuel level: 11 gallons
+------------------------------
+Mileage: 97
+Fuel level: 11 gallons
+------------------------------
+Mileage: 98
+Fuel level: 11 gallons
+------------------------------
+Mileage: 99
+Fuel level: 11 gallons
+------------------------------
+Mileage: 100
+Fuel level: 11 gallons
+------------------------------
+Mileage: 101
+Fuel level: 11 gallons
+------------------------------
+Mileage: 102
+Fuel level: 11 gallons
+------------------------------
+Mileage: 103
+Fuel level: 11 gallons
+------------------------------
+Mileage: 104
+Fuel level: 11 gallons
+------------------------------
+Mileage: 105
+Fuel level: 11 gallons
+------------------------------
+Mileage: 106
+Fuel level: 11 gallons
+------------------------------
+Mileage: 107
+Fuel level: 11 gallons
+------------------------------
+Mileage: 108
+Fuel level: 11 gallons
+------------------------------
+Mileage: 109
+Fuel level: 11 gallons
+------------------------------
+Mileage: 110
+Fuel level: 11 gallons
+------------------------------
+Mileage: 111
+Fuel level: 11 gallons
+------------------------------
+Mileage: 112
+Fuel level: 11 gallons
+------------------------------
+Mileage: 113
+Fuel level: 11 gallons
+------------------------------
+Mileage: 114
+Fuel level: 11 gallons
+------------------------------
+Mileage: 115
+Fuel level: 11 gallons
+------------------------------
+Mileage: 116
+Fuel level: 11 gallons
+------------------------------
+Mileage: 117
+Fuel level: 11 gallons
+------------------------------
+Mileage: 118
+Fuel level: 11 gallons
+------------------------------
+Mileage: 119
+Fuel level: 11 gallons
+------------------------------
+Mileage: 120
+Fuel level: 10 gallons
+------------------------------
+Mileage: 121
+Fuel level: 10 gallons
+------------------------------
+Mileage: 122
+Fuel level: 10 gallons
+------------------------------
+Mileage: 123
+Fuel level: 10 gallons
+------------------------------
+Mileage: 124
+Fuel level: 10 gallons
+------------------------------
+Mileage: 125
+Fuel level: 10 gallons
+------------------------------
+Mileage: 126
+Fuel level: 10 gallons
+------------------------------
+Mileage: 127
+Fuel level: 10 gallons
+------------------------------
+Mileage: 128
+Fuel level: 10 gallons
+------------------------------
+Mileage: 129
+Fuel level: 10 gallons
+------------------------------
+Mileage: 130
+Fuel level: 10 gallons
+------------------------------
+Mileage: 131
+Fuel level: 10 gallons
+------------------------------
+Mileage: 132
+Fuel level: 10 gallons
+------------------------------
+Mileage: 133
+Fuel level: 10 gallons
+------------------------------
+Mileage: 134
+Fuel level: 10 gallons
+------------------------------
+Mileage: 135
+Fuel level: 10 gallons
+------------------------------
+Mileage: 136
+Fuel level: 10 gallons
+------------------------------
+Mileage: 137
+Fuel level: 10 gallons
+------------------------------
+Mileage: 138
+Fuel level: 10 gallons
+------------------------------
+Mileage: 139
+Fuel level: 10 gallons
+------------------------------
+Mileage: 140
+Fuel level: 10 gallons
+------------------------------
+Mileage: 141
+Fuel level: 10 gallons
+------------------------------
+Mileage: 142
+Fuel level: 10 gallons
+------------------------------
+Mileage: 143
+Fuel level: 10 gallons
+------------------------------
+Mileage: 144
+Fuel level: 9 gallons
+------------------------------
+Mileage: 145
+Fuel level: 9 gallons
+------------------------------
+Mileage: 146
+Fuel level: 9 gallons
+------------------------------
+Mileage: 147
+Fuel level: 9 gallons
+------------------------------
+Mileage: 148
+Fuel level: 9 gallons
+------------------------------
+Mileage: 149
+Fuel level: 9 gallons
+------------------------------
+Mileage: 150
+Fuel level: 9 gallons
+------------------------------
+Mileage: 151
+Fuel level: 9 gallons
+------------------------------
+Mileage: 152
+Fuel level: 9 gallons
+------------------------------
+Mileage: 153
+Fuel level: 9 gallons
+------------------------------
+Mileage: 154
+Fuel level: 9 gallons
+------------------------------
+Mileage: 155
+Fuel level: 9 gallons
+------------------------------
+Mileage: 156
+Fuel level: 9 gallons
+------------------------------
+Mileage: 157
+Fuel level: 9 gallons
+------------------------------
+Mileage: 158
+Fuel level: 9 gallons
+------------------------------
+Mileage: 159
+Fuel level: 9 gallons
+------------------------------
+Mileage: 160
+Fuel level: 9 gallons
+------------------------------
+Mileage: 161
+Fuel level: 9 gallons
+------------------------------
+Mileage: 162
+Fuel level: 9 gallons
+------------------------------
+Mileage: 163
+Fuel level: 9 gallons
+------------------------------
+Mileage: 164
+Fuel level: 9 gallons
+------------------------------
+Mileage: 165
+Fuel level: 9 gallons
+------------------------------
+Mileage: 166
+Fuel level: 9 gallons
+------------------------------
+Mileage: 167
+Fuel level: 9 gallons
+------------------------------
+Mileage: 168
+Fuel level: 8 gallons
+------------------------------
+Mileage: 169
+Fuel level: 8 gallons
+------------------------------
+Mileage: 170
+Fuel level: 8 gallons
+------------------------------
+Mileage: 171
+Fuel level: 8 gallons
+------------------------------
+Mileage: 172
+Fuel level: 8 gallons
+------------------------------
+Mileage: 173
+Fuel level: 8 gallons
+------------------------------
+Mileage: 174
+Fuel level: 8 gallons
+------------------------------
+Mileage: 175
+Fuel level: 8 gallons
+------------------------------
+Mileage: 176
+Fuel level: 8 gallons
+------------------------------
+Mileage: 177
+Fuel level: 8 gallons
+------------------------------
+Mileage: 178
+Fuel level: 8 gallons
+------------------------------
+Mileage: 179
+Fuel level: 8 gallons
+------------------------------
+Mileage: 180
+Fuel level: 8 gallons
+------------------------------
+Mileage: 181
+Fuel level: 8 gallons
+------------------------------
+Mileage: 182
+Fuel level: 8 gallons
+------------------------------
+Mileage: 183
+Fuel level: 8 gallons
+------------------------------
+Mileage: 184
+Fuel level: 8 gallons
+------------------------------
+Mileage: 185
+Fuel level: 8 gallons
+------------------------------
+Mileage: 186
+Fuel level: 8 gallons
+------------------------------
+Mileage: 187
+Fuel level: 8 gallons
+------------------------------
+Mileage: 188
+Fuel level: 8 gallons
+------------------------------
+Mileage: 189
+Fuel level: 8 gallons
+------------------------------
+Mileage: 190
+Fuel level: 8 gallons
+------------------------------
+Mileage: 191
+Fuel level: 8 gallons
+------------------------------
+Mileage: 192
+Fuel level: 7 gallons
+------------------------------
+Mileage: 193
+Fuel level: 7 gallons
+------------------------------
+Mileage: 194
+Fuel level: 7 gallons
+------------------------------
+Mileage: 195
+Fuel level: 7 gallons
+------------------------------
+Mileage: 196
+Fuel level: 7 gallons
+------------------------------
+Mileage: 197
+Fuel level: 7 gallons
+------------------------------
+Mileage: 198
+Fuel level: 7 gallons
+------------------------------
+Mileage: 199
+Fuel level: 7 gallons
+------------------------------
+Mileage: 200
+Fuel level: 7 gallons
+------------------------------
+Mileage: 201
+Fuel level: 7 gallons
+------------------------------
+Mileage: 202
+Fuel level: 7 gallons
+------------------------------
+Mileage: 203
+Fuel level: 7 gallons
+------------------------------
+Mileage: 204
+Fuel level: 7 gallons
+------------------------------
+Mileage: 205
+Fuel level: 7 gallons
+------------------------------
+Mileage: 206
+Fuel level: 7 gallons
+------------------------------
+Mileage: 207
+Fuel level: 7 gallons
+------------------------------
+Mileage: 208
+Fuel level: 7 gallons
+------------------------------
+Mileage: 209
+Fuel level: 7 gallons
+------------------------------
+Mileage: 210
+Fuel level: 7 gallons
+------------------------------
+Mileage: 211
+Fuel level: 7 gallons
+------------------------------
+Mileage: 212
+Fuel level: 7 gallons
+------------------------------
+Mileage: 213
+Fuel level: 7 gallons
+------------------------------
+Mileage: 214
+Fuel level: 7 gallons
+------------------------------
+Mileage: 215
+Fuel level: 7 gallons
+------------------------------
+Mileage: 216
+Fuel level: 6 gallons
+------------------------------
+Mileage: 217
+Fuel level: 6 gallons
+------------------------------
+Mileage: 218
+Fuel level: 6 gallons
+------------------------------
+Mileage: 219
+Fuel level: 6 gallons
+------------------------------
+Mileage: 220
+Fuel level: 6 gallons
+------------------------------
+Mileage: 221
+Fuel level: 6 gallons
+------------------------------
+Mileage: 222
+Fuel level: 6 gallons
+------------------------------
+Mileage: 223
+Fuel level: 6 gallons
+------------------------------
+Mileage: 224
+Fuel level: 6 gallons
+------------------------------
+Mileage: 225
+Fuel level: 6 gallons
+------------------------------
+Mileage: 226
+Fuel level: 6 gallons
+------------------------------
+Mileage: 227
+Fuel level: 6 gallons
+------------------------------
+Mileage: 228
+Fuel level: 6 gallons
+------------------------------
+Mileage: 229
+Fuel level: 6 gallons
+------------------------------
+Mileage: 230
+Fuel level: 6 gallons
+------------------------------
+Mileage: 231
+Fuel level: 6 gallons
+------------------------------
+Mileage: 232
+Fuel level: 6 gallons
+------------------------------
+Mileage: 233
+Fuel level: 6 gallons
+------------------------------
+Mileage: 234
+Fuel level: 6 gallons
+------------------------------
+Mileage: 235
+Fuel level: 6 gallons
+------------------------------
+Mileage: 236
+Fuel level: 6 gallons
+------------------------------
+Mileage: 237
+Fuel level: 6 gallons
+------------------------------
+Mileage: 238
+Fuel level: 6 gallons
+------------------------------
+Mileage: 239
+Fuel level: 6 gallons
+------------------------------
+Mileage: 240
+Fuel level: 5 gallons
+------------------------------
+Mileage: 241
+Fuel level: 5 gallons
+------------------------------
+Mileage: 242
+Fuel level: 5 gallons
+------------------------------
+Mileage: 243
+Fuel level: 5 gallons
+------------------------------
+Mileage: 244
+Fuel level: 5 gallons
+------------------------------
+Mileage: 245
+Fuel level: 5 gallons
+------------------------------
+Mileage: 246
+Fuel level: 5 gallons
+------------------------------
+Mileage: 247
+Fuel level: 5 gallons
+------------------------------
+Mileage: 248
+Fuel level: 5 gallons
+------------------------------
+Mileage: 249
+Fuel level: 5 gallons
+------------------------------
+Mileage: 250
+Fuel level: 5 gallons
+------------------------------
+Mileage: 251
+Fuel level: 5 gallons
+------------------------------
+Mileage: 252
+Fuel level: 5 gallons
+------------------------------
+Mileage: 253
+Fuel level: 5 gallons
+------------------------------
+Mileage: 254
+Fuel level: 5 gallons
+------------------------------
+Mileage: 255
+Fuel level: 5 gallons
+------------------------------
+Mileage: 256
+Fuel level: 5 gallons
+------------------------------
+Mileage: 257
+Fuel level: 5 gallons
+------------------------------
+Mileage: 258
+Fuel level: 5 gallons
+------------------------------
+Mileage: 259
+Fuel level: 5 gallons
+------------------------------
+Mileage: 260
+Fuel level: 5 gallons
+------------------------------
+Mileage: 261
+Fuel level: 5 gallons
+------------------------------
+Mileage: 262
+Fuel level: 5 gallons
+------------------------------
+Mileage: 263
+Fuel level: 5 gallons
+------------------------------
+Mileage: 264
+Fuel level: 4 gallons
+------------------------------
+Mileage: 265
+Fuel level: 4 gallons
+------------------------------
+Mileage: 266
+Fuel level: 4 gallons
+------------------------------
+Mileage: 267
+Fuel level: 4 gallons
+------------------------------
+Mileage: 268
+Fuel level: 4 gallons
+------------------------------
+Mileage: 269
+Fuel level: 4 gallons
+------------------------------
+Mileage: 270
+Fuel level: 4 gallons
+------------------------------
+Mileage: 271
+Fuel level: 4 gallons
+------------------------------
+Mileage: 272
+Fuel level: 4 gallons
+------------------------------
+Mileage: 273
+Fuel level: 4 gallons
+------------------------------
+Mileage: 274
+Fuel level: 4 gallons
+------------------------------
+Mileage: 275
+Fuel level: 4 gallons
+------------------------------
+Mileage: 276
+Fuel level: 4 gallons
+------------------------------
+Mileage: 277
+Fuel level: 4 gallons
+------------------------------
+Mileage: 278
+Fuel level: 4 gallons
+------------------------------
+Mileage: 279
+Fuel level: 4 gallons
+------------------------------
+Mileage: 280
+Fuel level: 4 gallons
+------------------------------
+Mileage: 281
+Fuel level: 4 gallons
+------------------------------
+Mileage: 282
+Fuel level: 4 gallons
+------------------------------
+Mileage: 283
+Fuel level: 4 gallons
+------------------------------
+Mileage: 284
+Fuel level: 4 gallons
+------------------------------
+Mileage: 285
+Fuel level: 4 gallons
+------------------------------
+Mileage: 286
+Fuel level: 4 gallons
+------------------------------
+Mileage: 287
+Fuel level: 4 gallons
+------------------------------
+Mileage: 288
+Fuel level: 3 gallons
+------------------------------
+Mileage: 289
+Fuel level: 3 gallons
+------------------------------
+Mileage: 290
+Fuel level: 3 gallons
+------------------------------
+Mileage: 291
+Fuel level: 3 gallons
+------------------------------
+Mileage: 292
+Fuel level: 3 gallons
+------------------------------
+Mileage: 293
+Fuel level: 3 gallons
+------------------------------
+Mileage: 294
+Fuel level: 3 gallons
+------------------------------
+Mileage: 295
+Fuel level: 3 gallons
+------------------------------
+Mileage: 296
+Fuel level: 3 gallons
+------------------------------
+Mileage: 297
+Fuel level: 3 gallons
+------------------------------
+Mileage: 298
+Fuel level: 3 gallons
+------------------------------
+Mileage: 299
+Fuel level: 3 gallons
+------------------------------
+Mileage: 300
+Fuel level: 3 gallons
+------------------------------
+Mileage: 301
+Fuel level: 3 gallons
+------------------------------
+Mileage: 302
+Fuel level: 3 gallons
+------------------------------
+Mileage: 303
+Fuel level: 3 gallons
+------------------------------
+Mileage: 304
+Fuel level: 3 gallons
+------------------------------
+Mileage: 305
+Fuel level: 3 gallons
+------------------------------
+Mileage: 306
+Fuel level: 3 gallons
+------------------------------
+Mileage: 307
+Fuel level: 3 gallons
+------------------------------
+Mileage: 308
+Fuel level: 3 gallons
+------------------------------
+Mileage: 309
+Fuel level: 3 gallons
+------------------------------
+Mileage: 310
+Fuel level: 3 gallons
+------------------------------
+Mileage: 311
+Fuel level: 3 gallons
+------------------------------
+Mileage: 312
+Fuel level: 2 gallons
+------------------------------
+Mileage: 313
+Fuel level: 2 gallons
+------------------------------
+Mileage: 314
+Fuel level: 2 gallons
+------------------------------
+Mileage: 315
+Fuel level: 2 gallons
+------------------------------
+Mileage: 316
+Fuel level: 2 gallons
+------------------------------
+Mileage: 317
+Fuel level: 2 gallons
+------------------------------
+Mileage: 318
+Fuel level: 2 gallons
+------------------------------
+Mileage: 319
+Fuel level: 2 gallons
+------------------------------
+Mileage: 320
+Fuel level: 2 gallons
+------------------------------
+Mileage: 321
+Fuel level: 2 gallons
+------------------------------
+Mileage: 322
+Fuel level: 2 gallons
+------------------------------
+Mileage: 323
+Fuel level: 2 gallons
+------------------------------
+Mileage: 324
+Fuel level: 2 gallons
+------------------------------
+Mileage: 325
+Fuel level: 2 gallons
+------------------------------
+Mileage: 326
+Fuel level: 2 gallons
+------------------------------
+Mileage: 327
+Fuel level: 2 gallons
+------------------------------
+Mileage: 328
+Fuel level: 2 gallons
+------------------------------
+Mileage: 329
+Fuel level: 2 gallons
+------------------------------
+Mileage: 330
+Fuel level: 2 gallons
+------------------------------
+Mileage: 331
+Fuel level: 2 gallons
+------------------------------
+Mileage: 332
+Fuel level: 2 gallons
+------------------------------
+Mileage: 333
+Fuel level: 2 gallons
+------------------------------
+Mileage: 334
+Fuel level: 2 gallons
+------------------------------
+Mileage: 335
+Fuel level: 2 gallons
+------------------------------
+Mileage: 336
+Fuel level: 1 gallons
+------------------------------
+Mileage: 337
+Fuel level: 1 gallons
+------------------------------
+Mileage: 338
+Fuel level: 1 gallons
+------------------------------
+Mileage: 339
+Fuel level: 1 gallons
+------------------------------
+Mileage: 340
+Fuel level: 1 gallons
+------------------------------
+Mileage: 341
+Fuel level: 1 gallons
+------------------------------
+Mileage: 342
+Fuel level: 1 gallons
+------------------------------
+Mileage: 343
+Fuel level: 1 gallons
+------------------------------
+Mileage: 344
+Fuel level: 1 gallons
+------------------------------
+Mileage: 345
+Fuel level: 1 gallons
+------------------------------
+Mileage: 346
+Fuel level: 1 gallons
+------------------------------
+Mileage: 347
+Fuel level: 1 gallons
+------------------------------
+Mileage: 348
+Fuel level: 1 gallons
+------------------------------
+Mileage: 349
+Fuel level: 1 gallons
+------------------------------
+Mileage: 350
+Fuel level: 1 gallons
+------------------------------
+Mileage: 351
+Fuel level: 1 gallons
+------------------------------
+Mileage: 352
+Fuel level: 1 gallons
+------------------------------
+Mileage: 353
+Fuel level: 1 gallons
+------------------------------
+Mileage: 354
+Fuel level: 1 gallons
+------------------------------
+Mileage: 355
+Fuel level: 1 gallons
+------------------------------
+Mileage: 356
+Fuel level: 1 gallons
+------------------------------
+Mileage: 357
+Fuel level: 1 gallons
+------------------------------
+Mileage: 358
+Fuel level: 1 gallons
+------------------------------
+Mileage: 359
+Fuel level: 1 gallons
+------------------------------
+Mileage: 360
+Fuel level: 0 gallons
+------------------------------
